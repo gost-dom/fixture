@@ -67,6 +67,7 @@ will:
   - If the type is a struct (or a pointer to one), iterate all fields of the
     struct recursively.
   - If the type has a `SetTB(testing.TB)` method, it will be called.
+    - Embedding the buildin `fixture.Fixture` automatically embeds `testing.TB`.
   - If the type has a `Setup()` method, add this to a list of setup methods.
 
 The `Init` function will return the modified fixture, and a value with a
